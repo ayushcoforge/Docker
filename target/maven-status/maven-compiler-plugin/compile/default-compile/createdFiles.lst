@@ -1,0 +1,9 @@
+com/coforge/controller/StudentController.class
+com/coforge/entities/Student.class
+com/coforge/services/StudentService.class
+com/coforge/services/StudentServiceInterface.class
+com/coforge/repositories/StudentRepository.class
+com/coforge/StudentManagementAppSpringApplication.class
+com/coforge/ServletInitializer.class
+com/coforge/dao/StudentDaoInterface.class
+com/coforge/dao/StudentDao.class

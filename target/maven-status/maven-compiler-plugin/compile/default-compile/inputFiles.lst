@@ -1,0 +1,9 @@
+/workspaces/Docker/src/main/java/com/coforge/ServletInitializer.java
+/workspaces/Docker/src/main/java/com/coforge/StudentManagementAppSpringApplication.java
+/workspaces/Docker/src/main/java/com/coforge/controller/StudentController.java
+/workspaces/Docker/src/main/java/com/coforge/dao/StudentDao.java
+/workspaces/Docker/src/main/java/com/coforge/dao/StudentDaoInterface.java
+/workspaces/Docker/src/main/java/com/coforge/entities/Student.java
+/workspaces/Docker/src/main/java/com/coforge/repositories/StudentRepository.java
+/workspaces/Docker/src/main/java/com/coforge/services/StudentService.java
+/workspaces/Docker/src/main/java/com/coforge/services/StudentServiceInterface.java
